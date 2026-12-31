@@ -1,20 +1,502 @@
-<!doctype html>
-<html lang="en" class="dark scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300f2fe' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polygon points='12 2 2 7 12 12 22 7 12 2'/><polyline points='2 17 12 22 22 17'/><polyline points='2 12 12 17 22 12'/></svg>" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kunal Mishra | Enterprise AI Architect & Quantitative Researcher</title>
-    <meta name="description" content="Portfolio of Kunal Mishra — AI Solutioning & Presales Leader, AI Architect Sr. Advisor at NTT DATA. Specializing in Generative AI, Multi-Agent Systems, Knowledge Graphs, and Quantitative Econometrics." />
-    <meta name="keywords" content="Kunal Mishra, AI Architect, NTT DATA, Agentic AI, Multi-Agent Systems, Responsible AI, Knowledge Graphs, Applied Econometrics, Databricks, Snowflake, Gurobi" />
-    <meta name="author" content="Kunal Mishra" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/index-2QGo_lFc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DfJaNxk4.css">
-  </head>
-  <body class="bg-dark-950 text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
-    <div id="root"></div>
-  </body>
+<!DOCTYPE html>
+<html lang="en" data-scheme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunal Mishra | Senior AI Architect and Leader</title>
+<meta name="claude:search" content="A dark, single-page personal portfolio for a senior AI architect, with a large-type hero, an animated agent network, and a story section split into Professional, Academic and Entrepreneur tabs. Visitors read the career timeline, filter selected work, see research and credentials, and find what roles and ventures the owner is open to. Light theme with indigo and saffron accents by default, and a dark cobalt and coral theme behind a switch.">
+<meta name="description" content="Kunal Mishra is a Senior AI Architect and leader with 14+ years across presales, solution architecture and delivery, now focused on agentic AI, doctoral research in multi-agent financial decision systems, and fintech AI ventures.">
+<meta name="theme-color" content="#F7F7FB">
+<script>try{var s=localStorage.getItem("km-scheme");if(s==="dark"||s==="light")document.documentElement.dataset.scheme=s}catch(e){}</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kunal Mishra | Senior AI Architect and Leader">
+<meta property="og:description" content="Agentic AI from pilot to governed production. Doctoral research in multi-agent financial decision systems. Open to ventures, research and AI or fintech AI leadership.">
+<meta property="og:image" content="https://drkunalmishra.github.io/assets/og.png">
+<meta property="og:url" content="https://drkunalmishra.github.io/">
+<link rel="canonical" href="https://drkunalmishra.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kunal Mishra",
+  "jobTitle": "AI Architect Sr. Advisor",
+  "worksFor": {"@type": "Organization", "name": "NTT DATA"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"},
+  "email": "mailto:mishrakunal1990@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/kunal-mishra-57aa902b",
+    "https://github.com/drkunalmishra",
+    "https://scholar.google.com/citations?user=ych3-7MAAAAJ&hl=en",
+    "https://www.researchgate.net/profile/Kunal-Mishra-22",
+    "https://orcid.org/0009-0003-0626-287X"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Kunal Mishra, home"><span class="mono-mark">KM</span><span>Kunal Mishra</span></a>
+    <nav aria-label="Main">
+      <button class="menu" aria-expanded="false" aria-controls="navlist">Menu</button>
+      <ul id="navlist">
+        <li><a href="#story">Story</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#open">Open to</a></li>
+        <li><a href="#contact" class="pill">Let's talk</a></li>
+      </ul>
+      <button class="theme" type="button" aria-label="Switch to dark theme" title="Switch colour theme">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="status"><span class="dot"></span>Open to ventures, research and AI or fintech AI leadership</p>
+      <h1 class="hero-name"><span>Kunal</span><span>Mishra</span></h1>
+      <p class="hero-role">Senior AI Architect &amp; Leader<span class="rot" aria-hidden="true"> for <b id="rot">enterprises</b></span></p>
+      <p class="hero-lede">I take agentic AI from pilot to governed production, and I research how autonomous agents should reach financial decisions together.</p>
+      <div class="cta">
+        <a class="btn primary" href="#story">Read my story</a>
+        <a class="btn" href="#work">See the work</a>
+        <a class="btn" href="assets/resume.pdf" data-resume hidden>Resume</a>
+      </div>
+      <ul class="socials" aria-label="Profiles">
+        <li><a href="https://www.linkedin.com/in/kunal-mishra-57aa902b" rel="noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/drkunalmishra" rel="noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=ych3-7MAAAAJ&amp;hl=en" rel="noopener" target="_blank">Scholar</a></li>
+        <li><a href="https://www.researchgate.net/profile/Kunal-Mishra-22" rel="noopener" target="_blank">ResearchGate</a></li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <canvas id="net"></canvas>
+      <div class="portrait"><img src="assets/portrait.jpg" alt="" onerror="this.parentNode.classList.add('none')"><span>KM</span></div>
+      <span class="tag t1">Enterprise AI</span>
+      <span class="tag t2">Research</span>
+      <span class="tag t3">Ventures</span>
+    </div>
+  </div>
+  <div class="wrap facts">
+    <div><p class="n"><b data-count="14">14</b><em>+</em></p><span>years across presales, architecture and delivery</span></div>
+    <div><p class="n"><b data-count="6">6</b></p><span>countries led on site, from Melbourne to Nanjing</span></div>
+    <div><p class="n"><b data-count="50">50</b><em>+</em></p><span>certifications, including Claude Certified Architect</span></div>
+    <div><p class="n"><b data-count="3">3</b></p><span>programmes in progress: DBA, FPM and MScFE</span></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Agentic AI</span><span>Multi-agent systems</span><span>Enterprise RAG</span><span>LLM gateways</span><span>AI governance</span><span>Knowledge graphs</span><span>LLMOps · AgentOps · AI FinOps</span><span>Quant finance</span><span>Azure</span><span>AWS</span><span>Databricks</span><span>Microsoft Fabric</span>
+    <span>Agentic AI</span><span>Multi-agent systems</span><span>Enterprise RAG</span><span>LLM gateways</span><span>AI governance</span><span>Knowledge graphs</span><span>LLMOps · AgentOps · AI FinOps</span><span>Quant finance</span><span>Azure</span><span>AWS</span><span>Databricks</span><span>Microsoft Fabric</span>
+  </div>
+</div>
+
+<section class="intro wrap">
+  <p class="big-quote reveal">I started out testing telecom billing systems in Nigeria, Bahrain and Ethiopia. Today I design the agents that enterprises trust with real decisions, and I study how those agents should <em>disagree, debate and settle</em> before money moves.</p>
+</section>
+
+<!-- STORY TABS -->
+<section class="story band-light" id="story">
+  <div class="wrap">
+    <h2 class="h2 split">Three stories, one direction</h2>
+    <p class="sub">Pick a lens. Each one is a different route to the same place: AI that holds up in production, in research and in a business.</p>
+
+    <div class="tabs" role="tablist" aria-label="Story">
+      <button role="tab" id="tab-pro" aria-controls="panel-pro" aria-selected="true">Professional</button>
+      <button role="tab" id="tab-acad" aria-controls="panel-acad" aria-selected="false" tabindex="-1">Academic</button>
+      <button role="tab" id="tab-ent" aria-controls="panel-ent" aria-selected="false" tabindex="-1">Entrepreneur</button>
+    </div>
+
+    <!-- PROFESSIONAL -->
+    <div class="panel" role="tabpanel" id="panel-pro" aria-labelledby="tab-pro">
+      <div class="panel-head">
+        <h3>From telecom floors to enterprise agents</h3>
+        <p>I started in telecom transformation, learned the craft of turning data into decisions, then spent a decade on the client-facing side of architecture: listening, designing, proving and defending solutions. Each role added one layer, and the layers now meet in enterprise agentic AI.</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="when"><span>Jul 2025 – now</span><span>Bengaluru</span></div>
+          <div class="what">
+            <h4>AI Architect Sr. Advisor <i>NTT DATA</i></h4>
+            <p>Reference architectures for enterprise generative and agentic AI, and the strategy that moves clients from isolated pilots to governed production.</p>
+            <details><summary>What that involves</summary><ul>
+              <li>Multi-agent solutions and enterprise RAG across Azure, AWS, Databricks and Microsoft Fabric: model selection, LLM gateways, guardrails, observability, LLMOps, AgentOps, AI FinOps.</li>
+              <li>Evaluation, quality and governance criteria for production AI: Responsible AI, security and regulatory controls.</li>
+              <li>Ontology-led knowledge architecture (taxonomies, semantic models, knowledge graphs) to ground RAG and agent reasoning.</li>
+              <li>AI maturity assessments, use-case portfolios and roadmaps; technical leadership on enterprise RFPs and RFIs through to executive solution defence.</li>
+            </ul></details>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span>Dec 2023 – Jul 2025</span><span>Bengaluru</span></div>
+          <div class="what">
+            <h4>Associate Director, Presales &amp; Solutioning <i>ORMAE</i></h4>
+            <p>Led presales across AI, machine learning, mathematical optimisation and data platforms, and brought early generative AI to clients.</p>
+            <details><summary>What that involves</summary><ul>
+              <li>Prioritised use cases by business value, data readiness, technical feasibility and implementation complexity.</li>
+              <li>Matched method to problem: BI, classical ML, optimisation, generative AI or a hybrid.</li>
+              <li>Proofs of concept with OpenAI and Meta Llama models for document analysis, knowledge assistance and decision support.</li>
+              <li>Partner accelerators with Gurobi, AIMMS and Databricks.</li>
+            </ul></details>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span>Sep 2021 – Nov 2023</span><span>Melbourne</span></div>
+          <div class="what">
+            <h4>Solutions Architect, Presales <i>Tech Mahindra</i></h4>
+            <p>On-site architect for Australian enterprise clients: cloud data platforms and ML on AWS and Azure, and first enterprise generative AI explorations in 2023.</p>
+            <details><summary>What that involves</summary><ul>
+              <li>Proofs of concept in forecasting, classification, segmentation and anomaly detection.</li>
+              <li>On-site client lead for stakeholder relationships and cross-border delivery.</li>
+            </ul></details>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span>Jan 2021 – Sep 2021</span><span>Bengaluru</span></div>
+          <div class="what">
+            <h4>Presales Solution Consultant, Intelligent Automation <i>JIFFY.ai</i></h4>
+            <p>Document-processing solutions combining RPA, OCR and AI rules, with measurable outcomes: extraction accuracy, effort saved, turnaround time.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span>Apr 2018 – Dec 2020</span><span>Bengaluru</span></div>
+          <div class="what">
+            <h4>Solution Consultant, Data Visualization &amp; Advanced Analytics <i>CRG Solutions</i></h4>
+            <p>Tableau dashboards, Alteryx pipelines and supervised ML studies: the analytical base for everything that followed.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span>2016 – 2018</span><span>Hyderabad · Bengaluru</span></div>
+          <div class="what">
+            <h4>Infosys and Tracxn</h4>
+            <p>Analytics proofs of concept for Telstra and Level 3 at Infosys, then sector and competitor research on early-stage companies for VC and PE clients at Tracxn.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span>Jun 2011 – Apr 2015</span><span>Nigeria · Bahrain · Ethiopia · China</span></div>
+          <div class="what">
+            <h4>Service Delivery Engineer <i>Huawei Technologies</i></h4>
+            <p>CRM, billing and BI transformation for telecom operators, on site in four countries.</p>
+            <details><summary>What that involves</summary><ul>
+              <li>On-site lead for Phase 1 user acceptance testing at VIVA Bahrain, with a 95% success rate.</li>
+              <li>Deployment for Ethio Telecom, including a 17.26 million customer migration.</li>
+              <li>Set up and mentored an 18-member test team in Nanjing, China.</li>
+            </ul></details>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- ACADEMIC -->
+    <div class="panel" role="tabpanel" id="panel-acad" aria-labelledby="tab-acad" hidden>
+      <div class="panel-head">
+        <h3>The questions that practice left open</h3>
+        <p>Architecture work kept raising questions I couldn't answer from a client room. When several AI agents disagree, who decides? How do you test a trading agent without it seeing the future? When will a planner trust a recommendation? Two professional doctorates gave those questions shape, and I now want to pursue them full depth as a researcher.</p>
+      </div>
+      <div class="acad-grid">
+        <div class="card">
+          <h4>Research focus</h4>
+          <ul class="ticks">
+            <li>Autonomous multi-agent decision systems under non-stationarity and execution constraints</li>
+            <li>Reconciling agent disagreement in portfolio allocation: weighted consensus, structured debate, hierarchical arbitration</li>
+            <li>Point-in-time contamination in foundation-model market backtests</li>
+            <li>Drawdown-constrained control for autonomous execution</li>
+            <li>Ontology-grounded, governed agents for regulated decision support</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Degrees</h4>
+          <ul class="degrees">
+            <li><b>DBA, Artificial Intelligence</b><span>Walsh College · 2024 – 2027</span><em>In progress</em></li>
+            <li><b>FPM, Business Analytics</b><span>ISBR Business School · 2024 – 2027</span><em>In progress</em></li>
+            <li><b>MSc Financial Engineering</b><span>WorldQuant University · 2025 – 2027</span><em>In progress</em></li>
+            <li><b>MS, AI and Machine Learning</b><span>Walsh College · 2024 – 2026</span></li>
+            <li><b>PG Program, AI and Machine Learning</b><span>Texas McCombs, UT Austin with Great Learning · 2024 – 2025</span></li>
+            <li><b>PGPM, Marketing</b><span>Great Lakes Institute of Management · 2015 – 2016</span></li>
+            <li><b>BE, Information Science</b><span>JSS Science and Technology University · 2007 – 2011</span></li>
+          </ul>
+        </div>
+      </div>
+      <h4 class="mini">Dissertation and theses</h4>
+      <div class="thesis">
+        <div><b>DBA dissertation</b><p>Multi-agent AI reconciliation for financial trading: weighted consensus, structured debate and hierarchical arbitration against a non-agentic baseline on the S&amp;P 500 and NIFTY 50, judged by Sharpe, Sortino and maximum drawdown.</p></div>
+        <div><b>FPM thesis</b><p>AI decision support for inventory buffers, and when planners trust or override it in inventory and S&amp;OP planning. Practitioner survey under way.</p></div>
+      </div>
+      <h4 class="mini">Published</h4>
+      <ul class="pubs">
+        <li><a href="https://www.researchgate.net/publication/410748110" target="_blank" rel="noopener">Agentic AI for ESG-Aligned Supply Chain Resilience in Apparel SMEs: A Multi-Agent Framework and Illustrative Simulation</a><span>The IUP Journal of Management Research · Jun 2026 · lead author, with B. Setty</span></li>
+        <li><a href="https://www.researchgate.net/publication/413732064" target="_blank" rel="noopener">Real-Time Dashboarding for EV Battery Supply Chains Using Blockchain: Advancing Circular Insights Through Effective Sustainability Metrics Communication</a><span>Journal of Informatics Education and Research · Jul 2025 · with B. Setty</span></li>
+      </ul>
+      <h4 class="mini">Working papers</h4>
+      <ul class="pubs wp">
+        <li>Multi-agent reconciliation mechanisms for financial trading<span>From the DBA dissertation</span></li>
+        <li>Weather and climate risk in developed and developing equity markets<span>With Dr. Shreya Chakraborthy · literature review, proposal and feasibility study done · aimed at a Scopus Q1 journal</span></li>
+        <li>Cross-market generalisation of alternative data signals (GDELT, Google Trends, macro indicators)<span>S&amp;P 500 and NIFTY 50</span></li>
+        <li>Human trust and override behaviour in AI inventory decisions<span>With Dr. Balaji Setty · data collection in progress</span></li>
+      </ul>
+    </div>
+
+    <!-- ENTREPRENEUR -->
+    <div class="panel" role="tabpanel" id="panel-ent" aria-labelledby="tab-ent" hidden>
+      <div class="panel-head">
+        <h3>Seen from every side of the table</h3>
+        <p>I've studied startups for investors, shaped and sold AI propositions for a vendor, and built partner offerings with technology firms. Now I'm building my own early proofs of concept in fintech AI for Indian markets, and I'm looking for the right founders, problem and backing to take one further.</p>
+      </div>
+      <div class="sides">
+        <div class="card"><span class="kicker">Investor side</span><h4>Tracxn</h4><p>Sector deep-dives and competitor studies on early-stage companies in enterprise software for VC, PE and corporate development clients. Certified as an angel investor by Venture Catalysts.</p></div>
+        <div class="card"><span class="kicker">Vendor side</span><h4>ORMAE and NTT DATA</h4><p>Go-to-market propositions, business cases and proofs of concept, plus partner accelerators with Gurobi, AIMMS and Databricks. Learned what makes a buyer say yes.</p></div>
+        <div class="card"><span class="kicker">Builder side</span><h4>Own proofs of concept</h4><p>Fintech AI builds on GitHub, from an algorithmic trading prototype to cross-market signal research. Early stage, built in the open.</p></div>
+      </div>
+      <h4 class="mini">What I'm building</h4>
+      <div class="builds">
+        <article>
+          <span class="badge">Proof of concept</span>
+          <h5>TradeIT</h5>
+          <p>An algorithmic trading prototype for NIFTY 100 index funds and value investing. An LLM sentiment engine reads news and alternative data; trades stay deterministic, with dynamic stop-losses and VaR limits. FastAPI backend.</p>
+          <a href="https://github.com/drkunalmishra/TradeIT" target="_blank" rel="noopener">Code on GitHub</a>
+        </article>
+        <article>
+          <span class="badge">Research seed</span>
+          <h5>Alternative data signals</h5>
+          <p>Adaptive feature selection over GDELT news, search interest and macro indicators, tested for whether signals that work in the US carry over to India.</p>
+          <a href="https://github.com/drkunalmishra/AlternateData" target="_blank" rel="noopener">Notebooks on GitHub</a>
+        </article>
+        <article>
+          <span class="badge">Thesis to product</span>
+          <h5>Agent reconciliation engine</h5>
+          <p>The doctoral work on how agents settle disagreements is the core I'd want under a fintech product: explainable, drawdown-aware allocation decisions.</p>
+          <a href="#work">See the research</a>
+        </article>
+      </div>
+      <p class="note">I'm open to co-founding, early technical leadership or advisory roles where agentic AI meets finance, supply chains or regulated decisions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="wrap">
+    <h2 class="h2 split">Selected work</h2>
+    <p class="sub">Client architecture, doctoral research and my own builds. Client work is described without client names.</p>
+    <div class="filters" role="group" aria-label="Filter work">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="fin">Fintech AI</button>
+      <button aria-pressed="false" data-f="ent">Enterprise AI</button>
+      <button aria-pressed="false" data-f="res">Research</button>
+      <button aria-pressed="false" data-f="build">Builds</button>
+    </div>
+    <div class="grid" id="grid">
+      <article class="proj feature" data-c="fin res">
+        <span class="cat">Fintech AI · Doctoral research</span>
+        <h3>Multi-agent reconciliation for trading</h3>
+        <p>When several AI agents propose different portfolios, how should they settle? Weighted consensus, structured debate and hierarchical arbitration, compared with a non-agentic baseline on the S&amp;P 500 and NIFTY 50.</p>
+        <ul class="chips"><li>Multi-agent</li><li>Portfolio allocation</li><li>Sharpe · Sortino · max drawdown</li></ul>
+        <span class="state">In progress</span>
+      </article>
+      <article class="proj" data-c="fin res build">
+        <span class="cat">Fintech AI · Research</span>
+        <h3>Cross-market alternative data signals</h3>
+        <p>Do signals from GDELT news, search interest and macro data generalise from the US to India? Adaptive feature selection across the S&amp;P 500 and NIFTY 50.</p>
+        <ul class="chips"><li>Python</li><li>GDELT</li><li>Google Trends</li><li>Feature selection</li></ul>
+        <a class="go" href="https://github.com/drkunalmishra/AlternateData" target="_blank" rel="noopener">Code on GitHub</a>
+      </article>
+      <article class="proj" data-c="fin build">
+        <span class="cat">Fintech AI · Build</span>
+        <h3>TradeIT, algorithmic trading prototype</h3>
+        <p>NIFTY 100 index funds and value investing, with an LLM sentiment engine on news and alternative data, deterministic execution and VaR limits.</p>
+        <ul class="chips"><li>Python</li><li>FastAPI</li><li>LLMs</li><li>yfinance</li></ul>
+        <a class="go" href="https://github.com/drkunalmishra/TradeIT" target="_blank" rel="noopener">Code on GitHub</a>
+      </article>
+      <article class="proj" data-c="fin res">
+        <span class="cat">Quant finance · MScFE</span>
+        <h3>Regime rotation and derivative pricing</h3>
+        <p>A VIX-driven rotation strategy with Markov chain and hidden Markov regimes; Heston, Bates and Merton pricing with Monte Carlo, Longstaff–Schwartz and barrier options.</p>
+        <ul class="chips"><li>HMM</li><li>Stochastic modelling</li><li>Monte Carlo</li></ul>
+      </article>
+      <article class="proj feature" data-c="ent">
+        <span class="cat">Enterprise AI · NTT DATA</span>
+        <h3>Enterprise agentic AI reference architectures</h3>
+        <p>Blueprints that take agents from demo to production: enterprise RAG, agent platforms, model gateways, guardrails and observability, run with LLMOps, AgentOps and AI FinOps.</p>
+        <ul class="chips"><li>Azure</li><li>AWS</li><li>Databricks</li><li>Microsoft Fabric</li></ul>
+      </article>
+      <article class="proj" data-c="ent">
+        <span class="cat">Enterprise AI</span>
+        <h3>Ontology-led knowledge architecture</h3>
+        <p>Business taxonomies, semantic models and knowledge graphs that ground retrieval, sharpen agent reasoning and make answers explainable.</p>
+        <ul class="chips"><li>Knowledge graphs</li><li>Semantic models</li><li>RAG grounding</li></ul>
+      </article>
+      <article class="proj" data-c="ent">
+        <span class="cat">AI strategy</span>
+        <h3>AI maturity and use-case portfolios</h3>
+        <p>Assessments that score use cases on value, data readiness, feasibility and complexity, then turn them into roadmaps from pilots to governed adoption.</p>
+        <ul class="chips"><li>Roadmaps</li><li>Governance</li><li>RFP leadership</li></ul>
+      </article>
+      <article class="proj" data-c="res">
+        <span class="cat">Research · Published</span>
+        <h3>Agentic AI for ESG supply chain resilience</h3>
+        <p>A multi-agent framework for apparel SMEs, examined through an illustrative simulation. The IUP Journal of Management Research, 2026.</p>
+        <ul class="chips"><li>Multi-agent</li><li>ESG</li><li>Simulation</li></ul>
+        <a class="go" href="https://www.researchgate.net/publication/410748110" target="_blank" rel="noopener">Read on ResearchGate</a>
+      </article>
+      <article class="proj" data-c="res">
+        <span class="cat">Research · NLP</span>
+        <h3>Character-level Transformer language model</h3>
+        <p>Built from the ground up: causal attention masking, Transformer blocks, and generation with temperature, top-k and top-p sampling.</p>
+        <ul class="chips"><li>Transformers</li><li>Attention masking</li><li>Sampling</li></ul>
+      </article>
+      <article class="proj" data-c="build ent">
+        <span class="cat">Build · Data engineering</span>
+        <h3>Lakehouse data warehouse on Databricks</h3>
+        <p>A modern warehouse built on lakehouse principles: the scale of a data lake with the transactions, schemas and governance of a warehouse.</p>
+        <ul class="chips"><li>Databricks</li><li>Lakehouse</li><li>Data modelling</li></ul>
+        <a class="go" href="https://github.com/drkunalmishra/datawarehouse-project-databricks" target="_blank" rel="noopener">Code on GitHub</a>
+      </article>
+      <article class="proj" data-c="build ent">
+        <span class="cat">Build · Learning resource</span>
+        <h3>AI architecture patterns, interactive book</h3>
+        <p>An interactive edition of enterprise AI architecture patterns, adapted from an MIT-licensed open-source collection.</p>
+        <ul class="chips"><li>HTML</li><li>Architecture patterns</li></ul>
+        <a class="go" href="https://github.com/drkunalmishra/ai-architecture-patterns-book" target="_blank" rel="noopener">Code on GitHub</a>
+      </article>
+      <article class="proj" data-c="res">
+        <span class="cat">Research · FPM</span>
+        <h3>Trust in AI inventory decisions</h3>
+        <p>When do planners accept or override AI recommendations on inventory buffers? A practitioner survey with follow-up interviews.</p>
+        <ul class="chips"><li>Survey design</li><li>S&amp;OP</li><li>Human-AI trust</li></ul>
+        <span class="state">Data collection</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="approach band-blue" id="approach">
+  <div class="wrap">
+    <h2 class="h2 split">How I take AI to production</h2>
+    <p class="sub">The same arc on every engagement, whether it's a bank, a retailer or my own prototype.</p>
+    <ol class="steps">
+      <li><h3>Discover</h3><p>Start from the decision the business needs to make, not the model.</p></li>
+      <li><h3>Assess</h3><p>Score each use case on value, data readiness, feasibility and complexity.</p></li>
+      <li><h3>Architect</h3><p>Pick the method that fits: BI, ML, optimisation, generative or agentic AI.</p></li>
+      <li><h3>Prove</h3><p>A proof of concept with evaluation criteria agreed before anyone writes code.</p></li>
+      <li><h3>Govern and scale</h3><p>Guardrails, observability and cost control, so the pilot survives contact with production.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="beliefs wrap">
+  <h2 class="h2 split">What I believe</h2>
+  <div class="bel-grid">
+    <div><h3>A pilot is not a product</h3><p>Most AI value is lost between the demo and production. I design for the second day, not the first.</p></div>
+    <div><h3>Method follows problem</h3><p>Sometimes the answer is an agent. Sometimes it's an optimiser or a dashboard. Honesty here saves budgets.</p></div>
+    <div><h3>Evidence over enthusiasm</h3><p>Sharpe ratios, drawdowns, extraction accuracy, override rates. If it can't be measured, it can't be trusted.</p></div>
+    <div><h3>Govern before you scale</h3><p>Responsible AI, security and cost controls belong in the architecture, not in a later phase.</p></div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="stack" id="stack">
+  <div class="wrap">
+    <h2 class="h2 split">The toolkit</h2>
+    <div class="stack-grid">
+      <div class="card"><h3>Agentic &amp; generative AI</h3><p>Multi-agent orchestration · agent platforms · enterprise RAG · context engineering · model selection · guardrails · AI evaluation · LLMOps · AgentOps · AI FinOps</p></div>
+      <div class="card"><h3>ML &amp; NLP</h3><p>Supervised learning · forecasting · anomaly detection · Transformers · BiLSTM · 1D CNN · TF-IDF · n-gram models · optimisation with Gurobi and AIMMS</p></div>
+      <div class="card"><h3>Quant &amp; econometrics</h3><p>Monte Carlo · stochastic modelling · Markov and hidden Markov regimes · Heston, Bates, Merton · Sharpe, Sortino, drawdown · causal-comparative design</p></div>
+      <div class="card"><h3>Cloud &amp; data</h3><p>Microsoft Azure · AWS · Google Cloud · Databricks · Microsoft Fabric · knowledge graphs · data warehousing</p></div>
+      <div class="card"><h3>Code &amp; analytics</h3><p>Python · Jupyter · NLTK · FastAPI · GitHub · Tableau · Power BI · Alteryx</p></div>
+      <div class="card"><h3>Research methods</h3><p>PRISMA systematic reviews · survey design · interviews · netnography · statistical analysis · research ethics (CITI)</p></div>
+    </div>
+    <h3 class="mini">Selected certifications</h3>
+    <ul class="certs">
+      <li><b>Claude Certified Architect – Foundations</b><span>Anthropic · 2026</span></li>
+      <li><b>Claude Certified Associate – Foundations</b><span>Anthropic · 2026</span></li>
+      <li><b>Agentic AI Business Solutions Architect</b><span>Microsoft · 2026</span></li>
+      <li><b>Azure AI Engineer Associate</b><span>Microsoft · 2026</span></li>
+      <li><b>Fabric Data Engineer Associate</b><span>Microsoft</span></li>
+      <li><b>Azure Data Engineer Associate</b><span>Microsoft</span></li>
+      <li><b>GitHub Copilot</b><span>Microsoft · 2026</span></li>
+      <li><b>Databricks Certified Data Analyst Associate</b><span>Databricks</span></li>
+      <li><b>Foundations of Financial Engineering</b><span>WorldQuant University · 2026</span></li>
+      <li><b>Certified Angel Investor</b><span>Venture Catalysts</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- OPEN TO -->
+<section class="open band-coral" id="open">
+  <div class="wrap">
+    <h2 class="h2 split">What I'm open to next</h2>
+    <p class="sub">Based in Bengaluru. Open to roles in India, the UAE, Saudi Arabia and Bahrain, and to research positions abroad.</p>
+    <div class="open-grid">
+      <a class="opt" href="#panel-ent" data-tab="tab-ent">
+        <span class="kicker">Entrepreneurship</span>
+        <h3>Build a fintech AI venture</h3>
+        <p>Co-founder, founding technical leader or adviser where agentic AI meets markets, supply chains or regulated decisions.</p>
+        <span class="arrow">Read the entrepreneur story</span>
+      </a>
+      <a class="opt" href="#panel-acad" data-tab="tab-acad">
+        <span class="kicker">Research</span>
+        <h3>Research AI in financial decisions</h3>
+        <p>A research-focused PhD or research collaboration on autonomous decision systems in finance and econometrics.</p>
+        <span class="arrow">Read the academic story</span>
+      </a>
+      <a class="opt" href="#panel-pro" data-tab="tab-pro">
+        <span class="kicker">Leadership roles</span>
+        <h3>Lead AI or fintech AI</h3>
+        <p>Head of AI architecture, AI practice leader or principal architect, scaling agentic AI from pilot to production.</p>
+        <span class="arrow">Read the professional story</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="h2 huge split">Let's build what's next</h2>
+    <p class="sub">A venture idea, a research question or a role where AI has to work for real. I'd like to hear it.</p>
+    <a class="mail" href="mailto:mishrakunal1990@gmail.com">mishrakunal1990@gmail.com</a>
+    <button class="btn copy" type="button" data-copy="mishrakunal1990@gmail.com">Copy email</button>
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/kunal-mishra-57aa902b" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/drkunalmishra" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://scholar.google.com/citations?user=ych3-7MAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+      <li><a href="https://www.researchgate.net/profile/Kunal-Mishra-22" target="_blank" rel="noopener">ResearchGate</a></li>
+      <li><a href="https://orcid.org/0009-0003-0626-287X" target="_blank" rel="noopener">ORCID</a></li>
+      <li><a href="assets/resume.pdf" data-resume hidden>Resume (PDF)</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap bar">
+    <p>© 2026 Kunal Mishra · Bengaluru, India · English and Hindi</p>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<a class="float-mail" href="#contact" aria-label="Contact Kunal">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>
+</a>
+
+<script src="main.js"></script>
+</body>
 </html>
